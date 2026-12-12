@@ -1,4 +1,4 @@
-# ✨ Free Gemini & Nano Banana 3 Watermark Remover (Bulk Images & Videos)
+# ✨ Free Gemini & Google Flow Watermark Remover (Gemini Omni & Nano Banana)
 
 <p align="center">
   <a href="https://ishara-madu.github.io/gemini-watermark-remover/">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>Bulk remove visible Gemini and Google Flow watermarks from Nano Banana 3 (1K–8K) AI images and Gemini Omni / Veo 3 videos online.</strong><br>
+  <strong>Remove visible Gemini and Google Flow watermarks from Gemini Omni videos and Nano Banana AI images online.</strong><br>
   Completely free, private, and runs 100% client-side in your web browser with zero quality loss.
 </p>
 
@@ -39,10 +39,9 @@ $$\text{Original} = \frac{\text{Watermarked} - (\text{Logo} \times \alpha)}{1 - 
 ## 🚀 Features
 
 - 🔒 **100% Private & Client-Side:** Files never leave your device. All rendering is handled locally in your browser via HTML5 Canvas and WebCodecs.
-- 🖼️ **Nano Banana 3, 2 & Pro Image Support (1K–8K):** Clean images (PNG, JPG, WebP) with instant high-resolution lossless PNG export.
-- 📦 **Lag-Free Bulk Image & Video Queues:** Process batches in a background Web Worker with instant ZIP export for images, and sequential hardware WebCodecs encoding for videos.
+- 🖼️ **Gemini & Nano Banana Image Support:** Clean images (PNG, JPG, WebP) with instant high-resolution lossless PNG export.
 - 🎬 **Gemini Omni, Google Flow & Veo 3 Video Support:** Fast frame-by-frame processing with MP4 export while preserving original audio tracks.
-- 🎛️ **Live Tuner, Model Presets & Tune-Once Batch Mode:** Quick-select presets for Nano Banana 3, Adaptive, Gemini Omni, Flow, and Veo, or tune file #1 and apply across the entire batch.
+- 🎛️ **Live Tuner & Model Presets:** Quick-select model presets for Nano Banana, Gemini Omni, Flow, and Veo alongside real-time sliders and dual zoomed comparison views.
 - ⚡ **Zero Quality Loss:** Restores exact pixel colors without blurry inpainting.
 - 📱 **Fully Responsive:** Beautiful, clean, modern UI optimized for desktop, tablet, and mobile browsers.
 - 🆓 **Unlimited & Free:** No signups, no subscriptions, and no secondary watermarks.

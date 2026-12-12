@@ -3,16 +3,16 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ishara-madu.github.io/gemini-watermark-remover/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://ishara-madu.github.io/gemini-watermark-remover/assets/logo.webp</image:loc>
-      <image:title>Free Gemini &amp; Nano Banana 3 Bulk Watermark Remover</image:title>
+      <image:title>Free Gemini Watermark Remover &amp; Logo Remover</image:title>
     </image:image>
     <image:image>
       <image:loc>https://ishara-madu.github.io/gemini-watermark-remover/assets/before.webp</image:loc>
-      <image:title>Google Gemini and Nano Banana 3 Image Before Watermark Removal</image:title>
+      <image:title>Google Gemini and Nano Banana Image Before Watermark Removal</image:title>
     </image:image>
     <image:image>
       <image:loc>https://ishara-madu.github.io/gemini-watermark-remover/assets/after.webp</image:loc>
@@ -21,7 +21,7 @@
   </url>
   <url>
     <loc>https://ishara-madu.github.io/gemini-watermark-remover/about.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
